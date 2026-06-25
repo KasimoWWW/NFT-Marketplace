@@ -1,0 +1,79 @@
+.mushroom {
+    padding-top: 360px;
+    padding-bottom: 60px;
+    background: 
+        linear-gradient(180deg, #A259FF00, #A259FF),
+        url('../img/mushroom-bg.png') center center/cover no-repeat;
+        .mushroom__items {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            gap: 30px;
+        }
+        & &__owner {
+            background: var(--dark-gray);
+            border-radius: 20px;
+            padding: 10px 20px;
+        }
+        & &__title {
+            font-weight: 600;
+            font-size: 51px;
+            line-height: 110%;
+            text-transform: capitalize;
+            color: #fff;
+        }
+        .mushroom__timer {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            background: #3B3B3B80;
+            padding: 30px;
+            border-radius: 20px;
+            color: #fff;
+            &-title {
+                font-family: var(--space-mono);
+                font-size: 12px;
+                line-height: 110%;
+            }
+            &-content {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 10px;
+                span {
+                    font-family: var(--space-mono);
+                    font-weight: 700;
+                    font-size: 28px;
+                    line-height: 140%;
+                }
+            }
+            &-num {
+                font-weight: 700;
+                font-family: var(--space-mono);
+                font-size: 38px;
+                line-height: 120%;
+            }
+            &-name {
+                font-size: 12px;
+                line-height: 110%;
+                font-family: var(--space-mono);
+                margin-top: 5px;
+            }
+        }
+        & &__btn {
+            background: #fff;
+            border-color: #fff;
+            color: #000;
+            i {
+                color: var(--purple);
+            }
+            &:hover {
+                background: none;
+                color: #fff;
+                i {
+                    color: #fff;
+                }
+            }
+        }
+}

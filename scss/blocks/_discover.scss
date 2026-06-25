@@ -1,0 +1,44 @@
+.discover {
+    padding-block: var(--padding-block-size);
+    & &__content {
+        margin-top: var(--content-margin-size);
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        .discover__item {
+            background: var(--dark-gray);
+            @include up-animation;
+            &-img {
+                width: 100%;
+            }
+            &-text {
+                padding: 20px 30px 25px 30px;
+            }
+            &-owner {
+                margin-top: 5px;
+            }
+            &-info {
+                margin-top: 25px;
+                display: flex;
+                justify-content: space-between;
+                .info_item {
+                    .info_title {
+                        font-size: 12px;
+                        line-height: 110%;
+                        color: var(--gray);
+                        font-family: var(--space-mono);
+                    }
+                    .info_value {
+                        margin-top: 8px;
+                        color: #fff;
+                        font-family: var(--space-mono);
+                        line-height: 140%;
+                    }
+                    &:last-child {
+                        text-align: right;
+                    }
+                }
+            }
+        }
+    }
+}

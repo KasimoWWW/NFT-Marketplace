@@ -1,0 +1,358 @@
+// 1200 - 993
+// 992 - 769
+// 768 - 577
+// 576 - 320
+
+@media screen and (max-width: 1200px) {
+  :root {
+    --container-size: 960px;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  :root {
+    --header-block-padding-size: 15px;
+    --container-size: 690px;
+    --main-title-size: 38px;
+    --subtitle-size: 16px;
+    --promo-info-num-size: 22px;
+    --promo-info-text-size: 16px;
+    --title-size: 28px;
+    --padding-block-size: 40px;
+    --content-margin-size: 40px;
+  }
+  .header {
+    & &__menu {
+      justify-content: center;
+      height: 100vh;
+      width: 50%;
+      background: rgba(0, 0, 0, 0.7);
+      top: 0;
+      flex-direction: column;
+      position: fixed;
+      right: -200%;
+      transition: 0.3s all;
+    }
+    & &__menu-active {
+      right: 0;
+      transition: 0.3s all;
+    }
+    & &__burger {
+      display: flex;
+      z-index: 30;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 24px;
+      width: 24px;
+      background: none;
+      border: none;
+      padding: 5.25px 3px;
+      transition: 0.3s all;
+      .line {
+        display: block;
+        height: 1.5px;
+        background: #fff;
+        transition: 0.3s all;
+        &:nth-child(1) {
+          width: 80%;
+          transition: 0.3s all;
+        }
+        &:nth-child(2) {
+          width: 100%;
+          transition: 0.3s all;
+        }
+        &:nth-child(3) {
+          width: 80%;
+          transition: 0.3s all;
+        }
+      }
+    }
+    & &__burger-active {
+      transition: 0.3s all;
+      .line {
+        transition: 0.3s all;
+        &:nth-child(1) {
+          width: 100%;
+          transform: rotate(45deg) translate(5px, 3px);
+          transition: 0.3s all;
+        }
+        &:nth-child(2) {
+          width: 0%;
+          transition: 0.3s all;
+        }
+        &:nth-child(3) {
+          width: 100%;
+          transform: rotate(135deg) translate(-5px, 3px);
+          transition: 0.3s all;
+        }
+      }
+    }
+  }
+  .collection {
+    & &__content {
+      grid-template-columns: repeat(2, 1fr);
+      .collection__item {
+        &:nth-child(3) {
+          display: none;
+        }
+      }
+    }
+  }
+  .creators {
+    & &__content {
+      grid-template-columns: repeat(2, 1fr);
+      .creators__item {
+        flex-direction: row;
+        &-num {
+          top: 13px;
+          left: 12px;
+        }
+        &-avatar {
+          height: 60px;
+          width: 60px;
+        }
+        &-text {
+          text-align: left;
+        }
+        &:nth-child(n + 7) {
+          display: none;
+        }
+      }
+    }
+  }
+  .categories {
+    & &__content {
+      .categories__item {
+        &-title {
+          font-size: 16px;
+          padding: 20px 20px 25px 20px;
+        }
+      }
+    }
+  }
+  .discover {
+    & &__content {
+      grid-template-columns: repeat(2, 1fr);
+      .discover__item {
+        &:nth-child(3) {
+          display: none;
+        }
+      }
+    }
+  }
+  .mushroom {
+    & &__title {
+      font-size: 38px;
+    }
+  }
+  .works {
+    & &__content {
+      .works__item {
+        padding: 10px 20px 30px 20px;
+        &-title {
+          font-size: 16px;
+        }
+        &-descr {
+          font-size: 12px;
+        }
+      }
+    }
+  }
+  .join {
+    & &__items {
+      padding: 40px 30px;
+      gap: 30px;
+    }
+    & &__form {
+      flex-direction: column;
+      gap: 16px;
+      input {
+        height: 46px;
+      }
+      button {
+        height: 46px;
+        width: 100%;
+        position: static;
+      }
+    }
+  }
+  .footer {
+    & &__content {
+      flex-direction: column;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  :root {
+    --container-size: 540px;
+  }
+  .header {
+    & &__logo {
+      width: 182px;
+    }
+  }
+  .promo {
+    padding-block: 40px;
+  }
+  .creators {
+    & &__content {
+      gap: 20px;
+    }
+  }
+  .categories {
+    & &__content {
+      gap: 20px;
+      .categories__item {
+        &-title {
+          font-size: 14px;
+          padding: 15px 15px 20px 15px;
+        }
+      }
+    }
+  }
+  .discover {
+    & &__content {
+      gap: 20px;
+    }
+  }
+  .mushroom {
+    & &__timer {
+      position: static;
+    }
+  }
+  .works {
+    & &__content {
+      gap: 20px;
+      .works__item {
+        padding: 10px 15px 25px 15px;
+        &-title {
+          font-size: 14px;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 576px) {
+  :root {
+    --header-inline-padding-size: 30px;
+    --promo-info-text-size: 14px;
+    --container-size: 315px;
+    --main-title-size: 28px;
+    --promo-info-text-size: 16px;
+  }
+  .small_btn {
+    display: flex;
+    margin-top: 40px;
+    width: 100%;
+  }
+  .promo {
+    & &__items {
+      grid-template-columns: 1fr;
+      .promo__card {
+        grid-row: auto;
+        grid-column: auto;
+      }
+      .promo__btn {
+        max-width: 100%;
+      }
+    }
+  }
+  .collection {
+    & &__content {
+      grid-template-columns: 1fr;
+      .collection__item {
+        &:nth-child(2) {
+          display: none;
+        }
+      }
+    }
+  }
+  .creators {
+    .creators__headline {
+      button {
+        display: none;
+      }
+    }
+    & &__content {
+      grid-template-columns: 1fr;
+      .creators__item:nth-child(n + 6) {
+        display: none;
+      }
+    }
+  }
+  .categories {
+    & &__content {
+      grid-template-columns: repeat(2, 1fr);
+      .categories__item {
+        &-title {
+            font-size: 16px;
+            padding: 20px 20px 25px 20px;
+        }
+      }
+    }
+  }
+  .discover {
+    .discover__headline {
+      button {
+        display: none;
+      }
+    }
+    & &__content {
+      grid-template-columns: 1fr;
+      .discover__item:nth-child(3) {
+        display: block;
+      }
+    }
+  }
+  .mushroom {
+    padding-top: 120px;
+    & &__timer {
+        width: 100%;
+    }
+    & &__btn {
+        width: 100%;
+    }
+  }
+  .works {
+    & &__content {
+        grid-template-columns: 1fr;
+        .works__item {
+            flex-direction: row;
+            &-img {
+                height: 100px;
+                width: 100px;
+            }
+            &-text {
+                text-align: left;
+            }
+        }
+    }
+  }
+  .join {
+    & &__items {
+        padding: 0;
+        background: none;
+        grid-template-columns: 1fr;
+    }
+  }
+  .footer {
+    & &__content {
+        .footer__item {
+            &-form {
+                flex-direction: column;
+                gap: 16px;
+                input {
+                    height: 46px;
+                }
+                button {
+                    height: 46px;
+                    width: 100%;
+                    position: static;
+                }
+            }
+        }
+    }
+  }
+}

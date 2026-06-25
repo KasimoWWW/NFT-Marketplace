@@ -1,0 +1,42 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: var(--dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: var(--header-block-padding-size);
+    padding-inline: var(--header-inline-padding-size);
+    & &__menu {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+        li {
+            a {
+                font-weight: 600;
+                line-height: 140%;
+                color: #fff;
+                text-decoration: none;
+                transition: 0.3s all;
+                &::after {
+                    content: '';
+                    display: block;
+                    height: 2px;
+                    width: 0%;
+                    background: var(--purple);
+                    transition: 0.3s all;
+                }
+                &:hover::after {
+                    width: 100%;
+                }
+                &:active {
+                    color: var(--purple);
+                }
+            }
+        }
+    }
+    & &__burger {
+        display: none;
+    }
+}
